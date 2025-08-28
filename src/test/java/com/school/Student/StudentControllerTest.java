@@ -62,7 +62,7 @@ class StudentControllerTest {
                         "name": "shan",
 						"phone": "9840142282",
 						"email": "eakshan@gmail.com",
-						"Location": "Bangalore"
+						"location": "Bangalore"
                     }
                 """))
                 .andExpect(status().isOk())
@@ -70,7 +70,7 @@ class StudentControllerTest {
                 .andExpect(jsonPath("$.name").value("shan"))
                 .andExpect(jsonPath("$.phone").value("9840142282"))
                 .andExpect(jsonPath("$.email").value("eakshan@gmail.com"))
-                .andExpect(jsonPath("$.Location").value("Bangalore"));
+                .andExpect(jsonPath("$.location").value("Bangalore"));
     }
 
 //    @Test
